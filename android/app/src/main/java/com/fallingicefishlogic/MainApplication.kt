@@ -1,4 +1,4 @@
-package com.ice.sky.falling.fish.quest
+package com.fallingicefishlogic
 
 import android.app.Application
 import com.facebook.react.PackageList

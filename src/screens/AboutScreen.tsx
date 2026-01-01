@@ -70,7 +70,7 @@ export default function AboutScreen({ navigation }: Props) {
     try {
       await Share.share({
         message:
-          'Ice Sky Falling Fish — relaxing falling-cube puzzle. Catch icy fish cubes from the sky and enjoy a calm ice-fishing atmosphere!',
+          'Falling Ice Fish Logic — relaxing falling-cube puzzle. Catch icy fish cubes from the sky and enjoy a calm ice-fishing atmosphere!',
       });
     } catch {
     }
@@ -145,7 +145,7 @@ export default function AboutScreen({ navigation }: Props) {
               }}
             >
               <Text style={[styles.aboutTitleLine, { fontSize: aboutFont + 0.6 * s, lineHeight: aboutLine + 1 }]}>
-                Ice Sky Falling Fish is a relaxing  yet 
+                Falling Ice Fish Logic is a relaxing  yet 
               </Text>
 
               <View style={{ height: paraGap }} />

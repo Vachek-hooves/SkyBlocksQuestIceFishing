@@ -1,4 +1,4 @@
-package com.ice.sky.falling.fish.quest
+package com.fallingicefishlogic
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

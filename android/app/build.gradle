@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.ice.sky.falling.fish.quest"
+    namespace "com.fallingicefishlogic"
     defaultConfig {
-        applicationId "com.ice.sky.falling.fish.quest"
+        applicationId "com.fallingicefishlogic"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
