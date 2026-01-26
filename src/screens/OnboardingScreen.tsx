@@ -18,7 +18,7 @@ import type { RootStackParamList } from '../navigation/types';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Onboarding'>;
 
-const BG = require('../assets/background.png');
+const BG = require('../assets/background3.png');
 const TOP_1 = require('../assets/onboarding1.png');
 const TOP_2 = require('../assets/onboarding2.png');
 const TOP_3 = require('../assets/onboarding3.png');
