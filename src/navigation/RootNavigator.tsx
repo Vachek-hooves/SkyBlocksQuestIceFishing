@@ -1,6 +1,6 @@
 import React from 'react';
-import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import type { RootStackParamList } from './types';
+import {createNativeStackNavigator} from '@react-navigation/native-stack';
+import type {RootStackParamList} from './types';
 
 import LoaderScreen from '../screens/LoaderScreen';
 import OnboardingScreen from '../screens/OnboardingScreen';
@@ -19,10 +19,7 @@ const Stack = createNativeStackNavigator<RootStackParamList>();
 
 export default function RootNavigator() {
   return (
-    <Stack.Navigator
-      initialRouteName="Loader"
-      screenOptions={{ headerShown: false }}
-    >
+    <Stack.Navigator screenOptions={{headerShown: false}}>
       <Stack.Screen name="Loader" component={LoaderScreen} />
       <Stack.Screen name="Onboarding" component={OnboardingScreen} />
       <Stack.Screen name="Menu" component={MenuScreen} />
@@ -33,7 +30,10 @@ export default function RootNavigator() {
 
       <Stack.Screen name="Progress" component={ProgressScreen} />
       <Stack.Screen name="Quest" component={QuestScreen} />
-      <Stack.Screen name="CollectionNoData" component={CollectionNoDataScreen} />
+      <Stack.Screen
+        name="CollectionNoData"
+        component={CollectionNoDataScreen}
+      />
       <Stack.Screen name="About" component={AboutScreen} />
     </Stack.Navigator>
   );
